@@ -18,7 +18,7 @@ To run this dashboard project on your local machine:
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/JihanNab/labwatt-iot-system.git
+git clone https://github.com/JihanNab/LabWatt-IoT-system.git
 ```
 2. Navigate to the project directory and install dependencies:
 ```bash
